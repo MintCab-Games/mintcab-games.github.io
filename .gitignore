@@ -1,0 +1,16 @@
+# Internal notes and AI tool files: kept on the owner's Mac, never in the public repo
+PRODUCT.md
+DESIGN.md
+AGENTS.md
+resources/
+.claude/
+.impeccable/
+.qoder/
+skills-lock.json
+
+# Build output and dependencies
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo

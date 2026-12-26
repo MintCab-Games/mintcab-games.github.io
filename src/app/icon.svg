@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0.00 0.00 300.00 300.00" stroke-linejoin="round" stroke-linecap="round">
+ <title>Mintcab Games</title>
+ <rect x="0" y="0" width="300" height="300" rx="66" fill="#FFF8EC"/>
+ <g transform="translate(150.00 150.00) rotate(45) scale(1.3600) translate(-50 -95)">
+  <path d="M42 6H58A36 36 0 0 1 94 42V168A16 16 0 0 1 78 184H22A16 16 0 0 1 6 168V42A36 36 0 0 1 42 6Z" fill="#2B2D42" stroke="#2B2D42" stroke-width="22.06" stroke-linejoin="round"/>
+  <path d="M42 6H58A36 36 0 0 1 94 42V168A16 16 0 0 1 78 184H22A16 16 0 0 1 6 168V42A36 36 0 0 1 42 6Z" fill="#16B47C"/>
+  <path d="M12 42H88L78 80H22Z" fill="#2B3550"/>
+  <rect x="17" y="94" width="66" height="48" rx="9" fill="#FFF8EC" stroke="#2B2D42" stroke-width="7"/>
+  <clipPath id="fav-sign"><rect x="23" y="100" width="54" height="36" rx="4"/></clipPath>
+  <g clip-path="url(#fav-sign)"><rect x="23.00" y="100.00" width="18.00" height="18.00" fill="#2B2D42"/><rect x="41.00" y="100.00" width="18.00" height="18.00" fill="#FFF8EC"/><rect x="59.00" y="100.00" width="18.00" height="18.00" fill="#2B2D42"/><rect x="23.00" y="118.00" width="18.00" height="18.00" fill="#FFF8EC"/><rect x="41.00" y="118.00" width="18.00" height="18.00" fill="#2B2D42"/><rect x="59.00" y="118.00" width="18.00" height="18.00" fill="#FFF8EC"/></g>
+ </g>
+</svg>

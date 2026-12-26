@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0.00 0.00 300.00 300.00" stroke-linejoin="round" stroke-linecap="round">
+ <title>Mintcab Games</title>
+ <rect x="0" y="0" width="300" height="300" rx="72" fill="#FFF8EC"/>
+ <g transform="translate(0 16)"><g transform="translate(150.00 141.00) rotate(45) scale(1.1200) translate(-50 -95)" fill="#0E7A54" stroke="#0E7A54" stroke-width="35.71" stroke-linejoin="round"><path d="M42 6H58A36 36 0 0 1 94 42V168A16 16 0 0 1 78 184H22A16 16 0 0 1 6 168V42A36 36 0 0 1 42 6Z"/><rect x="-5" y="52" width="16" height="12" rx="5"/><rect x="89" y="52" width="16" height="12" rx="5"/></g></g>
+ <g transform="translate(150.00 141.00) rotate(45) scale(1.1200) translate(-50 -95)">
+  <g fill="#2B2D42" stroke="#2B2D42" stroke-width="35.71" stroke-linejoin="round"><path d="M42 6H58A36 36 0 0 1 94 42V168A16 16 0 0 1 78 184H22A16 16 0 0 1 6 168V42A36 36 0 0 1 42 6Z"/><rect x="-5" y="52" width="16" height="12" rx="5"/><rect x="89" y="52" width="16" height="12" rx="5"/></g>
+  <g fill="#118C61" stroke="#FFF8EC" stroke-width="12.50" paint-order="stroke"><rect x="-5" y="52" width="16" height="12" rx="5"/><rect x="89" y="52" width="16" height="12" rx="5"/></g>
+  <path d="M42 6H58A36 36 0 0 1 94 42V168A16 16 0 0 1 78 184H22A16 16 0 0 1 6 168V42A36 36 0 0 1 42 6Z" fill="#16B47C" stroke="#FFF8EC" stroke-width="12.50" paint-order="stroke"/>
+  <rect x="20" y="52" width="60" height="104" rx="20" fill="#4CC598"/>
+  <path d="M15 46H85L76 80H24Z" fill="#2B3550"/>
+  <rect x="30" y="144" width="40" height="8" rx="4" fill="#2B3550" opacity=".45"/>
+  <rect x="14" y="88" width="72" height="31" rx="8" fill="#FFF8EC" stroke="#2B2D42" stroke-width="4.5"/>
+  <clipPath id="sign-c"><rect x="18.8" y="93.1" width="62.400000000000006" height="20.8" rx="3"/></clipPath>
+  <g clip-path="url(#sign-c)"><rect x="18.80" y="93.10" width="10.40" height="10.40" fill="#2B2D42"/><rect x="29.20" y="93.10" width="10.40" height="10.40" fill="#FFF8EC"/><rect x="39.60" y="93.10" width="10.40" height="10.40" fill="#2B2D42"/><rect x="50.00" y="93.10" width="10.40" height="10.40" fill="#FFF8EC"/><rect x="60.40" y="93.10" width="10.40" height="10.40" fill="#2B2D42"/><rect x="70.80" y="93.10" width="10.40" height="10.40" fill="#FFF8EC"/><rect x="18.80" y="103.50" width="10.40" height="10.40" fill="#FFF8EC"/><rect x="29.20" y="103.50" width="10.40" height="10.40" fill="#2B2D42"/><rect x="39.60" y="103.50" width="10.40" height="10.40" fill="#FFF8EC"/><rect x="50.00" y="103.50" width="10.40" height="10.40" fill="#2B2D42"/><rect x="60.40" y="103.50" width="10.40" height="10.40" fill="#FFF8EC"/><rect x="70.80" y="103.50" width="10.40" height="10.40" fill="#2B2D42"/></g>
+  <g fill="#FFF3C4" stroke="#2B2D42" stroke-width="3.5"><circle cx="24" cy="24" r="9"/><circle cx="76" cy="24" r="9"/></g>
+  <g fill="#E8394A"><rect x="15" y="176" width="16" height="6" rx="2"/><rect x="69" y="176" width="16" height="6" rx="2"/></g>
+ </g>
+</svg>
