@@ -110,7 +110,10 @@ export default function SupportPage() {
             <Panel id="playing" title="Playing">
               <div className="faq">
                 <Q id="offline" q="Does Honkaroo work offline?">
-                  <p>Yes, you can play without an internet connection. Ads need one, so the extra-hint videos only work when you&rsquo;re online.</p>
+                  <p>
+                    Yes, you can play without an internet connection. All optional videos, for extra hints and extra bumps, need one, and
+                    their buttons are hidden when no video is available.
+                  </p>
                 </Q>
                 <Q id="stuck" q="I’m stuck on a level. What can I do?">
                   <p>
@@ -144,6 +147,9 @@ export default function SupportPage() {
                     </li>
                     <li>
                       A <strong>Vibration</strong> switch.
+                    </li>
+                    <li>
+                      A <strong>Privacy policy</strong> button, which opens our <a href={site.routes.privacy}>privacy policy</a>.
                     </li>
                   </ul>
                   <p>And these accessibility switches:</p>

@@ -102,7 +102,7 @@ export default function PrivacyPage() {
             <p>
               Honkaroo shows ads from Google AdMob, a Google service: short videos you can choose to watch, and occasional ads between levels,
               after a win. Ads never interrupt a level. During a level, a video only plays if you choose to watch one. An optional video can
-              give you an extra hint, or extra bumps on a hard level.
+              give you extra hints, or extra bumps on a hard level.
             </p>
             <p>
               For advertising, analytics and fraud prevention, Google&rsquo;s ad software in the game automatically collects and shares with
@@ -127,7 +127,7 @@ export default function PrivacyPage() {
             </p>
             <p>
               Whether ads are personalized depends on your choices. Where Google&rsquo;s consent form applies, for example in the European
-              Economic Area and the United Kingdom, the game shows the form before your data is used for ads, and Google follows the choice
+              Economic Area, the United Kingdom and Switzerland, the game shows the form before your data is used for ads, and Google follows the choice
               you make there. You can change it any time:
             </p>
             <MenuPath label="Where to change your ad choice in the game" steps={["Honkaroo", "Settings", "Privacy options"]} />
