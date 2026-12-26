@@ -100,7 +100,8 @@ export default function SupportPage() {
                 <Q id="data" q="Does Honkaroo collect my data?">
                   <p>
                     We don&rsquo;t. Honkaroo has no accounts, no server of ours, and no analytics or crash reporting of our own. The ads
-                    come from Google AdMob, which collects your advertising ID, how you use the game and some device data. The{" "}
+                    come from Google AdMob, which collects your advertising ID, how you use the game and some device data, and may share it
+                    with Google&rsquo;s advertising partners. The{" "}
                     <a href={site.routes.privacy}>privacy policy</a> explains it in plain words.
                   </p>
                 </Q>

@@ -34,7 +34,7 @@ const SECTIONS = [
 
 const SHORT = [
   { icon: PhoneIcon, text: "Your progress stays on your phone. Android’s backup can copy it to your own Google account; we never receive it." },
-  { icon: PlayIcon, text: "The only data that leaves the game goes to Google’s AdMob ad software: IDs such as your advertising ID, your IP address, how you use the game, and diagnostics." },
+  { icon: PlayIcon, text: "Apart from Android’s backup of your progress, the only data that leaves the game goes to Google’s AdMob ad software: IDs such as your advertising ID, your IP address, how you use the game, and diagnostics. Google may share it with its advertising partners." },
   { icon: GearIcon, text: "Where Google’s consent form applies, you choose, and you can change your choice any time in the game’s Settings, under Privacy options." },
   { icon: EyeOffIcon, text: "No accounts, no analytics or crash reports of our own, no in-app purchases. This website has no cookies and no trackers." },
 ] as const;
@@ -105,8 +105,7 @@ export default function PrivacyPage() {
               give you extra hints, or extra bumps on a hard level.
             </p>
             <p>
-              For advertising, analytics and fraud prevention, Google&rsquo;s ad software in the game automatically collects and shares with
-              Google:
+              For advertising, analytics and fraud prevention, Google&rsquo;s ad software in the game automatically collects:
             </p>
             <ul>
               <li>
@@ -122,7 +121,9 @@ export default function PrivacyPage() {
               <li>information about your phone, such as its model and Android version.</li>
             </ul>
             <p>
-              This data is encrypted in transit and goes to Google, not to us. Google uses it as described in its <Out href={GOOGLE_PRIVACY}>privacy policy</Out> and in{" "}
+              This data is encrypted in transit. The ad software shares it with Google, and may also share it with Google&rsquo;s advertising
+              partners. Where Google&rsquo;s consent form applies, the form lists those partners. Mintcab Games doesn&rsquo;t receive this
+              data. Google uses it as described in its <Out href={GOOGLE_PRIVACY}>privacy policy</Out> and in{" "}
               <Out href={GOOGLE_PARTNERS}>How Google uses information from sites or apps that use our services</Out>.
             </p>
             <p>
@@ -184,8 +185,9 @@ export default function PrivacyPage() {
             </ul>
             <p>
               Because we hold no personal data about you, we have nothing to show you, correct or delete. For data Google holds about you,
-              use Google&rsquo;s own tools, described in its <Out href={GOOGLE_PRIVACY}>privacy policy</Out>. You can always write to us with
-              a question. If you live in the European Economic Area or the United Kingdom, you also have the right to complain to your local
+              use Google&rsquo;s own tools, described in its <Out href={GOOGLE_PRIVACY}>privacy policy</Out>. Google&rsquo;s advertising partners
+              have their own privacy policies, linked from the consent form where it applies. You can always write to us with a question. If
+              you live in the European Economic Area, the United Kingdom or Switzerland, you also have the right to complain to your local
               data protection authority.
             </p>
 
